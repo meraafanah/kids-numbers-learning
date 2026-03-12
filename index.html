@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn Numbers for Kids</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- زر تغيير الثيم (نهاري / ليلي) -->
+  <button id="themeToggle" onclick="toggleTheme()">🌙 Toggle Theme</button>
+
+  <h1>🎉 Learn Numbers 1-10 🎉</h1>
+  <p>Click on a number to see it and hear it!</p>
+
+  <!-- قسم الأرقام -->
+  <section class="numbers">
+    <!-- كل بطاقة رقم تحتوي على الرقم + نص + ملف الصوت الخاص به -->
+    
+    <div class="number-card" onclick="playNumberAudio(1)">
+      <h2>1</h2>
+      <p id="num1" class="number-info">One 🐶</p>
+      <audio id="audio1" src="ttsmaker-file-2026-1-26-3-13-18.mp3"></audio>
+    </div>
+
+    <div class="number-card" onclick="playNumberAudio(2)">
+      <h2>2</h2>
+      <p id="num2" class="number-info">Two 🐱</p>
+      <audio id="audio2" src="ttsmaker-file-2026-1-26-3-13-47.mp3"></audio>
+    </div>
+
+    <div class="number-card" onclick="playNumberAudio(3)">
+      <h2>3</h2>
+      <p id="num3" class="number-info">Three 🐰</p>
+      <audio id="audio3" src="ttsmaker-file-2026-1-26-3-14-35.mp3"></audio>
+    </div>
+
+    <div class="number-card" onclick="playNumberAudio(4)">
+      <h2>4</h2>
+      <p id="num4" class="number-info">Four 🦊</p>
+      <audio id="audio4" src="ttsmaker-file-2026-1-26-3-15-0.mp3"></audio>
+    </div>
+
+    <div class="number-card" onclick="playNumberAudio(5)">
+      <h2>5</h2>
+      <p id="num5" class="number-info">Five 🐻</p>
+      <audio id="audio5" src="ttsmaker-file-2026-1-26-3-15-20.mp3"></audio>
+    </div>
+
+    <div class="number-card" onclick="playNumberAudio(6)">
+      <h2>6</h2>
+      <p id="num6" class="number-info">Six 🐼</p>
+      <audio id="audio6" src="ttsmaker-file-2026-1-26-3-15-36.mp3"></audio>
+    </div>
+
+    <!-- الرقم 7 -->
+<div class="number-card" onclick="playNumberAudio(7)">
+  <h2>7</h2>
+  <p id="num7" class="number-info">Seven 🐸</p>
+  <audio id="audio7" src="ttsmaker-file-2026-1-26-3-40-54.mp3"></audio>
+</div>
+
+
+    <div class="number-card" onclick="playNumberAudio(8)">
+      <h2>8</h2>
+      <p id="num8" class="number-info">Eight 🦄</p>
+      <audio id="audio8" src="ttsmaker-file-2026-1-26-3-16-10.mp3"></audio>
+    </div>
+
+    <div class="number-card" onclick="playNumberAudio(9)">
+      <h2>9</h2>
+      <p id="num9" class="number-info">Nine 🐵</p>
+      <audio id="audio9" src="ttsmaker-file-2026-1-26-3-17-13.mp3"></audio>
+    </div>
+
+    <div class="number-card" onclick="playNumberAudio(10)">
+      <h2>10</h2>
+      <p id="num10" class="number-info">Ten 🐢</p>
+      <audio id="audio10" src="ttsmaker-file-2026-1-26-3-18-14.mp3"></audio>
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
