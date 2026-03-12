@@ -13,5 +13,4 @@ An interactive, kid-friendly web application designed to help children learn num
 - **CSS3:** Custom styling and animations.
 - **JavaScript (Vanilla):** Audio logic and theme switching.
 
-## 🚀 Live Demo
-*Coming soon! (I will show you how to enable this below)*
+[▶️ Click here to try the app live!](https://meraafanah.github.io/kids-numbers-learning/)
