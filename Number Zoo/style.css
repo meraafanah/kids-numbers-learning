@@ -1,0 +1,87 @@
+/* --------------------- القواعد العامة --------------------- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FFF5E1;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1 {
+  color: #FF6F61;
+}
+
+/* --------------------- ثيم ليلي --------------------- */
+body.dark {
+  background-color: #121212;
+  color: #FFF;
+}
+
+body.dark h1 {
+  color: #FFD700;
+}
+
+/* --------------------- زر تغيير الثيم --------------------- */
+#themeToggle {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  background-color: #FF6F61;
+  color: white;
+  transition: background 0.3s;
+}
+
+body.dark #themeToggle {
+  background-color: #FFD700;
+  color: #000;
+}
+
+/* --------------------- بطاقات الأرقام --------------------- */
+.numbers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.number-card {
+  background-color: #FFEBCC;
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.number-card:hover {
+  transform: scale(1.1);
+  background-color: #FFD699;
+}
+
+body.dark .number-card {
+  background-color: #333;
+}
+
+body.dark .number-card:hover {
+  background-color: #555;
+}
+
+/* --------------------- النصوص الخاصة بالأرقام --------------------- */
+.number-info {
+  display: none;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #FF6F61;
+}
+
+body.dark .number-info {
+  color: #FFD700;
+}
