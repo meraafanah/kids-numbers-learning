@@ -1,0 +1,17 @@
+# 🔢 Learn Numbers for Kids
+
+An interactive, kid-friendly web application designed to help children learn numbers from 1 to 10 using visual cues, emojis, and audio pronunciations.
+
+## ✨ Features
+- **Interactive Cards:** Each number has its own card with a fun animal emoji.
+- **Audio Support:** Click on any number to hear its pronunciation.
+- **Dark/Light Mode:** Includes a theme toggle for a comfortable viewing experience.
+- **Responsive Design:** Works smoothly on different screen sizes.
+
+## 🛠️ Tech Stack
+- **HTML5:** Semantic structure.
+- **CSS3:** Custom styling and animations.
+- **JavaScript (Vanilla):** Audio logic and theme switching.
+
+## 🚀 Live Demo
+*Coming soon! (I will show you how to enable this below)*
